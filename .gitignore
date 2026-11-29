@@ -1,0 +1,5 @@
+pycache/
+*.db
+plaque.png
+plaque_binaire.png
+voiture.jpg
